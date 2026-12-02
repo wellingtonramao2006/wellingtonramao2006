@@ -28,7 +28,7 @@
 ### Featured projects
 
 <div align="center">
-  <img src="assets/projects.svg" alt="BarberSite, Anki automation, an affiliate content prototype, and a 2.5D uniforms demo" width="100%" />
+  <img src="assets/project-highlights.svg" alt="BarberSite, Anki automation, an affiliate content prototype, and a 2.5D uniforms demo" width="100%" />
 </div>
 
 - [BarberSite](https://github.com/wellingtonramao2006/barbersite) — Appointment scheduling and an admin dashboard for barbershops.
