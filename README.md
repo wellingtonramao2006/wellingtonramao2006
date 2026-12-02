@@ -34,11 +34,7 @@ A browser-based 2.5D editor for customizing sports uniforms and exporting the re
 
 ![Studying: Python, SQL, Business Intelligence, Process Management, Process Mapping, Process Modeling, IT Management, IT Governance, and Process Automation](assets/studying-navy.svg)
 
-| Data & Programming | Process Management | IT & Automation |
-| --- | --- | --- |
-| Python | Process Management | IT Management |
-| SQL | Process Mapping | IT Governance |
-| Business Intelligence | Process Modeling | Process Automation |
+
 
 ---
 
