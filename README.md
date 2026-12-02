@@ -5,8 +5,8 @@
 <h2 align="center">Hello, I'm Wellington Ramão 👋</h2>
 
 <p align="center">
-  I'm exploring how technology, data, and management can work together to solve everyday problems.
-  I enjoy learning, turning ideas into practical solutions, and improving along the way.
+  I'm a student of IT Management, exploring how technology, data, and management can work together to solve everyday problems.
+  I enjoy learning, building practical solutions, and improving along the way.
 </p>
 
 <div align="center">
@@ -25,13 +25,18 @@
   <img src="assets/interests.svg" alt="Technology, data and analytics, management, and problem solving" width="100%" />
 </div>
 
-### How I approach projects
+### Featured projects
 
 <div align="center">
-  <img src="assets/projects.svg" alt="Ideas, build, learn, and share" width="100%" />
+  <img src="assets/projects.svg" alt="BarberSite, Anki automation, an affiliate content prototype, and a 2.5D uniforms demo" width="100%" />
 </div>
 
-I'm building my portfolio as I learn. You can explore the work I share in my [repositories](https://github.com/wellingtonramao2006?tab=repositories).
+- [BarberSite](https://github.com/wellingtonramao2006/barbersite) — Appointment scheduling and an admin dashboard for barbershops.
+- [Anki Automation](https://github.com/wellingtonramao2006/automacao-anki) — A Python workflow for generating flashcards and importing them into a local Anki setup.
+- [Affiliate Content Prototype](https://github.com/wellingtonramao2006/afiliados-automaticos) — A Python prototype for preparing short video scripts and content.
+- [K3 Uniforms Demo](https://github.com/wellingtonramao2006/k3-uniformes-demo) — A demo storefront with a 2.5D product studio and PNG export.
+
+Explore [all my repositories](https://github.com/wellingtonramao2006?tab=repositories).
 
 ---
 
