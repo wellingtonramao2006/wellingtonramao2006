@@ -1,19 +1,13 @@
-# ![Wellington Ramão, Information Technology Management at FATEC Franco da Rocha](assets/profile-cover.svg)
+# ![Wellington Ramão, Information Technology Management at FATEC Franco da Rocha](assets/canva-cover.svg)
 
-When I worked as a barber, I kept appointments and payments in a notebook. That gave me the idea for Ramão Cortes, a desktop app that brings those records together.
+When I worked as a barber, I kept appointments and payments in a notebook. That gave me the idea for Ramão Cortes.
 
-## Projects
+## Selected projects
 
-![](assets/profile-projects.svg)
+[![Ramão Cortes · Appointments, service records, and payments](assets/canva-ramao-cortes.svg)](https://github.com/wellingtonramao2006/ramao-cortes-demo)
 
-- **[Ramão Cortes](https://github.com/wellingtonramao2006/ramao-cortes-demo)** — Python app for barbershop appointments, services, and payments. The demo uses fictional data.
-- **[Anki Automation](https://github.com/wellingtonramao2006/automacao-anki)** — Turns study notes into flashcards with Gemini and imports them into Anki.
-- **[K3 Uniforms Studio](https://github.com/wellingtonramao2006/k3-uniformes-demo)** — A 2.5D sportswear editor that exports PNGs in the browser.
+[![Anki Automation · Study notes, flashcards, and Anki import](assets/canva-anki.svg)](https://github.com/wellingtonramao2006/automacao-anki)
 
-## Currently learning
-
-![](assets/profile-learning.svg)
-
-I study Information Technology Management at FATEC Franco da Rocha and am learning Python, SQL, and process modeling.
+[![K3 Uniforms Studio · 2.5D editor, colors and patterns, and PNG export](assets/canva-k3.svg)](https://github.com/wellingtonramao2006/k3-uniformes-demo)
 
 [LinkedIn](https://www.linkedin.com/in/wellington-ramao-29705b402/)
