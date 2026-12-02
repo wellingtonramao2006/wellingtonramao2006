@@ -36,4 +36,4 @@ I'm in semester 2 of 6. This semester includes Operating Systems Management, Pro
 
 ## Connect
 
-[GitHub](https://github.com/wellingtonramao2006)
+[LinkedIn](https://www.linkedin.com/in/wellington-ramao-29705b402/) · [GitHub](https://github.com/wellingtonramao2006)
