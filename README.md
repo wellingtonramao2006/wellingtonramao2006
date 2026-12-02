@@ -5,8 +5,6 @@
 ## About Me
 
 <p align="center">
-  <img src="assets/journey.png" alt="Conceptual illustration of a self-employed barber's journey into technology and data" width="100%" />
-</p>
 
 I'm studying Information Technology Management at FATEC Franco da Rocha. Before moving into IT, I worked as a self-employed barber. Managing appointments and the daily routine sparked my curiosity about how technology and management can make practical work simpler. Now I'm learning to connect both areas through study and hands-on projects.
 
