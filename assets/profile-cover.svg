@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <title>Wellington Ramão</title>
+  <desc>Information Technology Management at FATEC Franco da Rocha. An outline of a notebook connects to a simple process diagram.</desc>
+  <defs>
+    <pattern id="paper" width="19" height="19" patternUnits="userSpaceOnUse">
+      <path d="M19 0H0v19" fill="none" stroke="#B9C8AA" stroke-opacity=".22"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes trace-flow {
+      from { stroke-dashoffset: 72; }
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .flow { animation: trace-flow 2.9s ease-out 1 both; }
+    }
+  </style>
+  <rect width="1200" height="300" rx="18" fill="#203C32"/>
+  <path d="M68 65h58" stroke="#AFC3A3" stroke-width="4"/>
+  <text x="68" y="153" fill="#F6F0DD" font-family="Georgia, serif" font-size="80" font-weight="700">Wellington Ramão</text>
+  <text x="70" y="210" fill="#DCE6D2" font-family="Arial, sans-serif" font-size="31">Information Technology Management</text>
+  <text x="70" y="251" fill="#B9C8AA" font-family="Arial, sans-serif" font-size="27">FATEC Franco da Rocha</text>
+  <g aria-hidden="true">
+    <rect x="836" y="67" width="177" height="170" rx="9" fill="url(#paper)" stroke="#AFC3A3" stroke-opacity=".62" stroke-width="2"/>
+    <path d="M868 67v170m22-126h62m-62 23h87m-87 23h62m-62 23h44" fill="none" stroke="#AFC3A3" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+    <path d="M838 93h-12m12 24h-12m12 24h-12m12 24h-12m12 24h-12m12 24h-12" fill="none" stroke="#AFC3A3" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1014 152h32v-40h66m-66 40v42h66" fill="none" stroke="#83A88B" stroke-width="2"/>
+    <path class="flow" d="M1014 152h32v-40h66m-66 40v42h66" fill="none" stroke="#E1EAD6" stroke-opacity=".82" stroke-width="2" stroke-dasharray="12 60"/>
+    <circle cx="1118" cy="112" r="6" fill="#C5D6B3"/>
+    <circle cx="1118" cy="194" r="6" fill="#C5D6B3"/>
+  </g>
+</svg>

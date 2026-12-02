@@ -1,37 +1,19 @@
-<div align="center">
-  <img src="assets/hero.jpg" alt="Wellington Ramão — Technology, Management, Continuous Learning" width="100%" />
-</div>
+# ![Wellington Ramão, Information Technology Management at FATEC Franco da Rocha](assets/profile-cover.svg)
 
-## About Me
+When I worked as a barber, I kept appointments and payments in a notebook. That gave me the idea for Ramão Cortes, a desktop app that brings those records together.
 
-<p align="center">
+## Projects
 
-I'm studying Information Technology Management at FATEC Franco da Rocha. Before moving into IT, I worked as a self-employed barber. Managing appointments and the daily routine sparked my curiosity about how technology and management can make practical work simpler. Now I'm learning to connect both areas through study and hands-on projects.
+![](assets/profile-projects.svg)
 
-## Academic Journey
+- **[Ramão Cortes](https://github.com/wellingtonramao2006/ramao-cortes-demo)** — Python app for barbershop appointments, services, and payments. The demo uses fictional data.
+- **[Anki Automation](https://github.com/wellingtonramao2006/automacao-anki)** — Turns study notes into flashcards with Gemini and imports them into Anki.
+- **[K3 Uniforms Studio](https://github.com/wellingtonramao2006/k3-uniformes-demo)** — A 2.5D sportswear editor that exports PNGs in the browser.
 
-<p align="center">
-  <img src="assets/progress.svg" alt="Information Technology Management at FATEC Franco da Rocha: semester 2 of 6 completed, 33 percent" width="100%" />
-</p>
+## Currently learning
 
-I'm in semester 2 of 6. This semester includes Operating Systems Management, Programming Languages, Process Modeling, and an interdisciplinary process-modeling project. [View the official course curriculum (Portuguese)](https://fatecfrancodarocha.cps.sp.gov.br/gestao-da-tecnologia-da-informacao/).
+![](assets/profile-learning.svg)
 
-## Studies & Interests
+I study Information Technology Management at FATEC Franco da Rocha and am learning Python, SQL, and process modeling.
 
-<p align="center">
-  <img src="assets/interests.gif" alt="Topics I'm exploring: Python, business intelligence, SQL, IT consulting, AI for everyday life, process automation, and IT management" width="100%" />
-</p>
-
-## Featured Projects
-
-<p align="center">
-  <img src="assets/project-highlights.svg" alt="Three featured demos: Anki Automation, Ramão Cortes, and K3 Uniforms" width="100%" />
-</p>
-
-- [Anki Automation](https://github.com/wellingtonramao2006/automacao-anki) — A Python prototype that turns study notes into flashcards and imports them into a local Anki collection.
-- [Ramão Cortes Demo](https://github.com/wellingtonramao2006/ramao-cortes-demo) — A local barbershop management demo for appointments, services, and cash records, using fictional data.
-- [K3 Uniforms Demo](https://github.com/wellingtonramao2006/k3-uniformes-demo) — An anonymized, AI-assisted sportswear customization prototype with a 2.5D editor and local PNG export. See the repository for third-party credits and license notices.
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/wellington-ramao-29705b402/) · [GitHub](https://github.com/wellingtonramao2006)
+[LinkedIn](https://www.linkedin.com/in/wellington-ramao-29705b402/)
