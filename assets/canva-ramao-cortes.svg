@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1188" height="297" viewBox="0 0 1188 297">
 <defs>
+  <filter id="profile-navy-grade" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 -.014  0 1 0 0 .003  0 0 1 0 .026  0 0 0 1 0" result="cool"/>
+    <feComposite in="cool" in2="SourceGraphic" operator="in" result="coolShape"/>
+    <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -.8 1.85 -1.05 0 -.013" result="green"/>
+    <feComponentTransfer in="green" result="greenStrength"><feFuncA type="linear" slope="10"/></feComponentTransfer>
+    <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -1.5 1.5 0 0 .012" result="greenOrOlive"/>
+    <feComponentTransfer in="greenOrOlive" result="oliveStrength"><feFuncA type="linear" slope="12"/></feComponentTransfer>
+    <feComposite in="greenStrength" in2="oliveStrength" operator="in" result="blueMask"/>
+    <feColorMatrix in="SourceGraphic" type="matrix" values=".143 .508 .049 0 .024  .178 .632 .061 0 .038  .232 .822 .079 0 .143  0 0 0 1 0" result="blue"/>
+    <feComposite in="blue" in2="blueMask" operator="in" result="blueDetails"/>
+    <feComposite in="blueDetails" in2="coolShape" operator="over"/>
+  </filter>
+  <linearGradient id="profile-navy-wash" x1="0" x2="1">
+    <stop stop-color="#080C14" stop-opacity=".33"/>
+    <stop offset=".47" stop-color="#132341" stop-opacity=".04"/>
+    <stop offset="1" stop-color="#244477" stop-opacity=".21"/>
+  </linearGradient>
+  <linearGradient id="profile-feather">
+    <stop stop-color="#fff" stop-opacity=".58"/>
+    <stop offset=".028" stop-color="#fff"/>
+    <stop offset=".972" stop-color="#fff"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".58"/>
+  </linearGradient>
+</defs><defs><mask id="profile-edges" maskUnits="userSpaceOnUse" x="0" y="0" width="1188" height="297"><rect width="1188" height="297" rx="15.443999999999999" fill="url(#profile-feather)"/></mask></defs><g mask="url(#profile-edges)"><g filter="url(#profile-navy-grade)">
+<defs>
 <filter id="filter-remove-color" x="0%" y="0%" width="100%" height="100%">
 <feColorMatrix color-interpolation-filters="sRGB" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0" />
 </filter>
@@ -354,4 +379,4 @@
 <use xlink:href="#source-35" transform="matrix(0.613321, 0, 0, 0.613038, 845.404, 83.67838)"/>
 </g>
 </g>
-</svg>
+</g><rect width="1188" height="297" fill="url(#profile-navy-wash)"/></g></svg>
